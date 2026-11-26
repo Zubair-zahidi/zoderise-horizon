@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs><linearGradient id="bg" x1="70" y1="15" x2="1110" y2="610" gradientUnits="userSpaceOnUse"><stop stop-color="#101C28"/><stop offset="1" stop-color="#0A111B"/></linearGradient><linearGradient id="g" x1="734" y1="94" x2="1050" y2="524" gradientUnits="userSpaceOnUse"><stop stop-color="#8FE5D9"/><stop offset=".55" stop-color="#8ABEF2"/><stop offset="1" stop-color="#567FB6"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="928" cy="306" r="254" stroke="url(#g)" stroke-opacity=".2"/><ellipse cx="928" cy="306" rx="280" ry="108" transform="rotate(-32 928 306)" stroke="url(#g)" stroke-opacity=".65"/><ellipse cx="928" cy="306" rx="280" ry="108" transform="rotate(55 928 306)" stroke="url(#g)" stroke-opacity=".45"/>
+  <path d="m928 175 112 65v132l-112 65-112-65V240l112-65Z" fill="#193346" stroke="url(#g)" stroke-width="2"/><path d="m869 337 59-104 59 104M869 337h118M928 233v146" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M0 510h1200" stroke="#8AAFC6" stroke-opacity=".15"/>
+  <g transform="translate(86 78)"><path d="M29 2 56 17.5v31L29 64 2 48.5v-31L29 2Z" stroke="url(#g)" stroke-width="2"/><path d="m29 12 18 10v21L29 53 11 43V22l18-10Z" stroke="url(#g)" stroke-opacity=".55"/><path d="m18 40 11-19 11 19M18 40h22M29 21v28" stroke="url(#g)" stroke-width="2" stroke-linecap="round"/></g>
+  <text x="86" y="225" font-family="Manrope, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="7" fill="#F1F6F8">ZODERISE.</text>
+  <text x="86" y="330" font-family="Manrope, Arial, sans-serif" font-size="67" font-weight="600" letter-spacing="-4" fill="#F1F6F8">Technology,</text>
+  <text x="86" y="408" font-family="Manrope, Arial, sans-serif" font-size="67" font-weight="600" letter-spacing="-4" fill="#9BC9F6">with a longer view.</text>
+  <text x="88" y="478" font-family="DM Mono, monospace" font-size="15" letter-spacing="2" fill="#9DADB9">INTELLIGENCE  /  SOFTWARE  /  INFRASTRUCTURE</text>
+</svg>
