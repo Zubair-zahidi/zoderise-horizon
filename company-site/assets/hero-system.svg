@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" fill="none">
+  <defs>
+    <linearGradient id="ring" x1="93" y1="103" x2="625" y2="529" gradientUnits="userSpaceOnUse"><stop stop-color="#8FE5D9" stop-opacity=".78"/><stop offset=".52" stop-color="#89BBF5" stop-opacity=".48"/><stop offset="1" stop-color="#5781B4" stop-opacity=".1"/></linearGradient>
+    <linearGradient id="core" x1="255" y1="177" x2="480" y2="442" gradientUnits="userSpaceOnUse"><stop stop-color="#25465A"/><stop offset="1" stop-color="#122333"/></linearGradient>
+    <linearGradient id="beam" x1="191" y1="163" x2="551" y2="465" gradientUnits="userSpaceOnUse"><stop stop-color="#9BE9DD"/><stop offset="1" stop-color="#7EB8F0"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 218 -218 0 364 315)" gradientUnits="userSpaceOnUse"><stop stop-color="#74DCCF" stop-opacity=".2"/><stop offset="1" stop-color="#74DCCF" stop-opacity="0"/></radialGradient>
+    <filter id="blur" x="80" y="80" width="560" height="490" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <circle cx="365" cy="310" r="230" fill="url(#glow)"/>
+  <circle cx="365" cy="310" r="205" stroke="url(#ring)" stroke-opacity=".5" stroke-dasharray="2 9"/>
+  <ellipse cx="365" cy="310" rx="256" ry="112" transform="rotate(-28 365 310)" stroke="url(#ring)" stroke-width="1.3"/>
+  <ellipse cx="365" cy="310" rx="256" ry="112" transform="rotate(56 365 310)" stroke="url(#ring)" stroke-width="1.3" opacity=".62"/>
+  <ellipse cx="365" cy="310" rx="180" ry="252" transform="rotate(15 365 310)" stroke="#8AB9D5" stroke-opacity=".18" stroke-dasharray="3 9"/>
+  <g opacity=".42" stroke="#82BBD0" stroke-width="1"><path d="M88 135h114v75h96M522 102h-92v73h-48M616 421H516v-66h-47M105 453h97v-82h90"/></g>
+  <g fill="#9BE9DD"><circle cx="88" cy="135" r="4"/><circle cx="202" cy="210" r="3"/><circle cx="522" cy="102" r="4"/><circle cx="382" cy="175" r="3"/><circle cx="616" cy="421" r="4"/><circle cx="469" cy="355" r="3"/><circle cx="105" cy="453" r="4"/><circle cx="292" cy="371" r="3"/></g>
+  <circle cx="365" cy="310" r="132" fill="#72D9CC" opacity=".11" filter="url(#blur)"/>
+  <path d="M365 179 477 244v131l-112 65-112-65V244l112-65Z" fill="url(#core)" stroke="url(#beam)" stroke-width="1.5"/>
+  <path d="m365 207 88 51v103l-88 51-88-51V258l88-51Z" stroke="#8BC9DB" stroke-opacity=".35"/>
+  <path d="m306 341 59-104 59 104M306 341h118M365 237v147" stroke="url(#beam)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="365" cy="341" r="8" fill="#9BE9DD"/>
+  <circle cx="365" cy="341" r="21" stroke="#9BE9DD" stroke-opacity=".36"/>
+  <g font-family="DM Mono, monospace" font-size="10" letter-spacing="1.4" fill="#B6C8D4">
+    <text x="69" y="119">INTELLIGENCE</text><text x="526" y="86">COMPUTE</text>
+    <text x="570" y="449">SECURITY</text><text x="76" y="478">SOFTWARE</text>
+  </g>
+  <g transform="translate(45 520)">
+    <rect width="184" height="53" rx="6" fill="#142433" stroke="#85B8D0" stroke-opacity=".27"/>
+    <circle cx="19" cy="19" r="4" fill="#9BE9DD"/>
+    <text x="32" y="22" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.2" fill="#8FA5B7">SYSTEM STATUS</text>
+    <text x="18" y="41" font-family="Manrope, sans-serif" font-size="11" fill="#EAF2F6">Connected by design</text>
+  </g>
+  <g transform="translate(492 34)">
+    <rect width="175" height="55" rx="6" fill="#142433" stroke="#85B8D0" stroke-opacity=".27"/>
+    <text x="14" y="21" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.2" fill="#8FA5B7">SYSTEMS / 001</text>
+    <path d="M14 34h147" stroke="#85B8D0" stroke-opacity=".2"/>
+    <text x="14" y="47" font-family="Manrope, sans-serif" font-size="10" fill="#EAF2F6">Intelligence + execution</text>
+  </g>
+</svg>
